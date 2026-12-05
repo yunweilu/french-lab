@@ -1,0 +1,26 @@
+key,contrast,a,a_en,b,b_en,note
+pair-001,u / ou,rue,street,roue,wheel,[y] lips rounded + tongue forward vs [u] tongue back
+pair-002,u / ou,tu,you,tout,all,
+pair-003,u / ou,vu,seen,vous,you,
+pair-004,u / ou,dessus,on top,dessous,underneath,
+pair-005,u / ou,pur,pure,pour,for,
+pair-006,u / i,su,known,si,if,
+pair-007,an / on,vent,wind,vont,(they) go,nasal [ɑ̃] open vs [ɔ̃] rounded
+pair-008,an / on,lent,slow,long,long,
+pair-009,an / on,blanc,white,blond,blond,
+pair-010,an / on,cent,hundred,son,sound / his,
+pair-011,an / in,an,year,un,one,[ɑ̃] vs [ɛ̃]/[œ̃]
+pair-012,an / in,vent,wind,vin,wine,
+pair-013,on / in,bon,good,bain,bath,
+pair-014,nasal / oral,bon,good,beau,beautiful,nasal vs no nasal
+pair-015,nasal / oral,an,year,a,has,
+pair-016,é / è,été,summer,était,was,[e] closed vs [ɛ] open (merged by some speakers)
+pair-017,é / è,les,the,lait,milk,
+pair-018,le / les,le,the (sg.),les,the (pl.),[ə] vs [e]: singular vs plural
+pair-019,deux / des,deux,two,des,some,[ø] rounded vs [e] spread
+pair-020,eu / eur,peu,little,peur,fear,[ø] closed vs [œ] open
+pair-021,s / z,poisson,fish,poison,poison,"ss = [s], single s between vowels = [z]"
+pair-022,s / z,ils sont,they are,ils ont,they have,liaison [z] changes the verb!
+pair-023,r,roue,wheel,loup,wolf,French r is in the throat
+pair-024,silent letters,petit,small (m.),petite,small (f.),the final t is silent unless an e follows
+pair-025,silent letters,grand,big (m.),grande,big (f.),

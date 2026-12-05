@@ -1,0 +1,22 @@
+__pycache__/
+_to_delete/
+.DS_Store
+.venv-lute/
+.venv/
+audio_cache/
+audio_cache/*.flac
+audio_cache/*.mp3
+dist/
+lute_data/
+output/
+practice/recordings/
+verbecc.log
+
+# Learner's personal data (recreated from templates/ by setup.sh)
+profile/
+sessions/*
+!sessions/.keep
+practice/*
+!practice/.keep
+data/my_words.csv
+learnfrench.zip

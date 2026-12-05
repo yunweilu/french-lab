@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>French Lab · Pronunciation</title>
+<style>
+  :root { --bg:#f6f6f3; --panel:#fff; --ink:#1c1c1a; --mute:#6b6b66; --line:#e4e3dd; --accent:#2457d6; --good:#1f8a4c; --warn:#b7791f; --bad:#c2410c; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#141413; --panel:#1d1d1b; --ink:#f1f0ea; --mute:#a3a29b; --line:#33332f; --accent:#7aa2ff; } }
+  * { box-sizing: border-box; }
+  body { margin:0; font:15px/1.45 -apple-system, "SF Pro Text", "Helvetica Neue", sans-serif; background:var(--bg); color:var(--ink); }
+  header { display:flex; align-items:baseline; gap:14px; padding:14px 22px; border-bottom:1px solid var(--line); }
+  header h1 { font-size:17px; margin:0; letter-spacing:.2px; }
+  header .sub { color:var(--mute); font-size:13px; }
+  main { display:grid; grid-template-columns: 300px 1fr; min-height: calc(100vh - 52px); }
+  aside { border-right:1px solid var(--line); padding:14px; overflow:auto; max-height: calc(100vh - 52px); }
+  aside select, aside input { width:100%; padding:7px 9px; border-radius:8px; border:1px solid var(--line); background:var(--panel); color:var(--ink); margin-bottom:8px; font:inherit; }
+  .item { padding:8px 10px; border-radius:8px; cursor:pointer; display:flex; justify-content:space-between; gap:8px; }
+  .item:hover { background:var(--panel); }
+  .item.sel { background:var(--panel); outline:1px solid var(--accent); }
+  .item small { color:var(--mute); }
+  .pill { font-size:11px; padding:1px 7px; border-radius:99px; background:var(--line); color:var(--ink); white-space:nowrap; align-self:center; }
+  .pill.g { background: color-mix(in srgb, var(--good) 22%, transparent); }
+  .pill.w { background: color-mix(in srgb, var(--warn) 25%, transparent); }
+  .pill.b { background: color-mix(in srgb, var(--bad) 22%, transparent); }
+  section.stage { padding:28px 36px; max-width: 900px; }
+  .target { font-size:44px; font-weight:650; margin:4px 0; }
+  .english { color:var(--mute); font-size:18px; }
+  .row { display:flex; flex-wrap:wrap; gap:10px; align-items:center; margin:18px 0; }
+  button { font:inherit; padding:9px 16px; border-radius:99px; border:1px solid var(--line); background:var(--panel); color:var(--ink); cursor:pointer; }
+  button.primary { background:var(--accent); color:#fff; border-color:transparent; }
+  button.rec { background:var(--bad); color:#fff; border-color:transparent; min-width:150px; }
+  button:disabled { opacity:.5; cursor:default; }
+  .seg button { border-radius:0; margin-left:-1px; } .seg button:first-child { border-radius:99px 0 0 99px; } .seg button:last-child { border-radius:0 99px 99px 0; }
+  .seg button.on { background:var(--ink); color:var(--bg); }
+  .speaker { color:var(--mute); font-size:13px; }
+  a { color:var(--accent); }
+  .meter { width:160px; height:8px; background:var(--line); border-radius:99px; overflow:hidden; }
+  .meter i { display:block; height:100%; width:0; background:var(--good); transition: width .05s; }
+  .scores { display:grid; grid-template-columns: repeat(3, 1fr); gap:12px; margin-top:8px; }
+  .tile { background:var(--panel); border:1px solid var(--line); border-radius:12px; padding:12px 14px; }
+  .tile .k { font-size:12px; color:var(--mute); text-transform:uppercase; letter-spacing:.6px; }
+  .tile .v { font-size:30px; font-weight:650; margin-top:2px; }
+  .tile .d { font-size:13px; color:var(--mute); }
+  ul.tips { padding-left:18px; } ul.tips li { margin:4px 0; }
+  .heard { font-size:18px; } .heard del { color:var(--bad); } .heard ins { color:var(--good); text-decoration:none; font-weight:600; }
+  canvas { width:100%; height:150px; background:var(--panel); border:1px solid var(--line); border-radius:12px; }
+  .legend { font-size:12px; color:var(--mute); } .legend b { display:inline-block; width:14px; height:3px; vertical-align:middle; margin:0 4px 0 10px; }
+  .empty { color:var(--mute); padding:40px 0; }
+  .err { color:var(--bad); }
+</style>
+</head>
+<body>
+<header><h1>French Lab · Pronunciation</h1><span class="sub">listen to many voices → record → compare</span></header>
+<main>
+  <aside>
+    <select id="deck"><option value="sounds">0 · Sound pairs</option><option value="core" selected>1 · Core words</option><option value="mine">2 · My words</option><option value="weak">Needs work (score &lt; 70)</option></select>
+    <select id="unit"></select>
+    <input id="q" placeholder="Search French or English…">
+    <div id="list"></div>
+  </aside>
+  <section class="stage" id="stage"><div class="empty">Pick a word on the left.</div></section>
+</main>
+<script>
+let ITEMS=[], STATS={}, cur=null, mode='word', voiceIdx=-1, recorder=null, chunks=[], lastResult=null, audioEl=null;
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+function pill(k){ const s=STATS[k]; if(!s||s.last==null) return ''; const c=s.last>=85?'g':s.last>=60?'w':'b'; return `<span class="pill ${c}">${s.last}</span>`; }
+
+async function load(){
+  const r=await fetch('/api/items'); const d=await r.json(); ITEMS=d.items; STATS=d.stats;
+  if(!ITEMS.length){ $('#stage').innerHTML='<div class="empty">No items yet. Run <code>./build_deck.sh</code> first, then reload.</div>'; return; }
+  fillUnits(); renderList();
+}
+function fillUnits(){
+  const deck=$('#deck').value; const units=[...new Set(ITEMS.filter(i=>i.deck===deck).map(i=>i.unit||i.contrast).filter(Boolean))];
+  $('#unit').innerHTML='<option value="">All</option>'+units.map(u=>`<option>${esc(u)}</option>`).join('');
+}
+function visible(){
+  const deck=$('#deck').value, unit=$('#unit').value, q=$('#q').value.toLowerCase();
+  return ITEMS.filter(i=>{
+    if(deck==='weak'){ const s=STATS[i.key]; if(!s||s.last==null||s.last>=70) return false; }
+    else if(i.deck!==deck) return false;
+    if(unit && (i.unit||i.contrast)!==unit) return false;
+    const t=[i.french,i.english,i.a,i.b,i.a_en,i.b_en].join(' ').toLowerCase();
+    return !q || t.includes(q);
+  });
+}
+function renderList(){
+  $('#list').innerHTML=visible().map(i=>`<div class="item ${cur&&cur.key===i.key?'sel':''}" data-k="${i.key}">
+    <div>${esc(i.deck==='sounds'?i.a+' / '+i.b:i.french)}<br><small>${esc(i.deck==='sounds'?i.contrast:i.english)}</small></div>${pill(i.key)}</div>`).join('') || '<div class="empty">Nothing here yet.</div>';
+  document.querySelectorAll('.item').forEach(el=>el.onclick=()=>select(el.dataset.k));
+}
+function voices(){
+  if(!cur) return [];
+  if(cur.deck==='sounds') return mode==='B'?cur.b_voices:cur.a_voices;
+  return mode==='example'?cur.example_voices:cur.voices;
+}
+function targetText(){ if(cur.deck==='sounds') return mode==='B'?cur.b:cur.a; return mode==='example'?cur.example:cur.french; }
+function select(k){
+  cur=ITEMS.find(i=>i.key===k); mode=cur.deck==='sounds'?'A':'word'; voiceIdx=-1; lastResult=null; renderList(); renderStage();
+}
+function renderStage(){
+  const isPair=cur.deck==='sounds';
+  const modes=isPair?[['A',cur.a],['B',cur.b]]:[['word','Word'],...(cur.example?[['example','Sentence']]:[])];
+  const t=targetText(); const word=(isPair?t:cur.french).replace(/[^\p{L}' -]/gu,'').trim();
+  const eng=isPair?(mode==='B'?cur.b_en:cur.a_en):(mode==='example'?cur.example_en:cur.english);
+  $('#stage').innerHTML=`
+    <div class="seg">${modes.map(([m,l])=>`<button class="${m===mode?'on':''}" data-m="${m}">${esc(l)}</button>`).join('')}</div>
+    <div class="target">${esc(t)}</div><div class="english">${esc(eng)}</div>
+    ${cur.note?`<p class="speaker">${esc(cur.note)}</p>`:''}
+    <div class="row">
+      <button class="primary" id="play">▶ Listen</button><button id="next">Another voice</button>
+      <span class="speaker" id="who">${voices().length} voices</span>
+    </div>
+    <div class="row speaker">Real people on video: <a target="_blank" href="https://youglish.com/pronounce/${encodeURIComponent(word)}/french">YouGlish</a> (pick the Québec accent in its menu) · <a target="_blank" href="https://forvo.com/word/${encodeURIComponent(word.split(' ')[0])}/#fr">Forvo</a></div>
+    <div class="row"><button class="rec" id="rec">● Record</button><div class="meter"><i id="lvl"></i></div><span class="speaker" id="status">Listen 2–3 times first, then record.</span></div>
+    <div id="result"></div>`;
+  document.querySelectorAll('.seg button').forEach(b=>b.onclick=()=>{ mode=b.dataset.m; voiceIdx=-1; lastResult=null; renderStage(); });
+  $('#play').onclick=()=>play(false); $('#next').onclick=()=>play(true); $('#rec').onclick=toggleRec;
+}
+function play(next){
+  const v=voices(); if(!v.length){ $('#who').textContent='No audio yet — run ./build_deck.sh'; return; }
+  voiceIdx = next||voiceIdx<0 ? (voiceIdx+1)%v.length : voiceIdx;
+  if(audioEl) audioEl.pause(); audioEl=new Audio('/audio/'+v[voiceIdx].file); audioEl.play();
+  const r=v[voiceIdx]; $('#who').textContent=`voice ${voiceIdx+1}/${v.length}: ${r.speaker} · ${r.source}${r.locale&&r.locale!=='fr'?' · '+r.locale:''}`;
+}
+async function toggleRec(){
+  if(recorder && recorder.state==='recording'){ recorder.stop(); return; }
+  let stream; try { stream=await navigator.mediaDevices.getUserMedia({audio:{echoCancellation:false,noiseSuppression:false,autoGainControl:true}}); }
+  catch(e){ $('#status').innerHTML='<span class="err">Microphone blocked. Allow it in the browser and macOS Settings › Privacy › Microphone.</span>'; return; }
+  const ctx=new AudioContext(), src=ctx.createMediaStreamSource(stream), an=ctx.createAnalyser(); an.fftSize=512; src.connect(an);
+  const buf=new Uint8Array(an.fftSize); let raf;
+  (function tick(){ an.getByteTimeDomainData(buf); let m=0; for(const x of buf) m=Math.max(m,Math.abs(x-128)); $('#lvl').style.width=Math.min(100,m*1.6)+'%'; raf=requestAnimationFrame(tick); })();
+  chunks=[]; recorder=new MediaRecorder(stream); recorder.ondataavailable=e=>chunks.push(e.data);
+  recorder.onstop=async()=>{ cancelAnimationFrame(raf); $('#lvl').style.width='0'; stream.getTracks().forEach(t=>t.stop()); ctx.close();
+    $('#rec').textContent='● Record'; $('#status').textContent='Analyzing… (first time loads the speech model, ~30 s)';
+    const blob=new Blob(chunks,{type:recorder.mimeType}); const fd=new FormData(); fd.append('audio',blob,'rec'); fd.append('key',cur.key); fd.append('mode',mode);
+    try { const r=await fetch('/api/analyze',{method:'POST',body:fd}); const d=await r.json(); if(d.error) throw new Error(d.error); lastResult=d; showResult(d);
+      STATS[cur.key]={tries:((STATS[cur.key]||{}).tries||0)+1,last:d.overall}; renderList(); $('#status').textContent='Saved. Try again as often as you like.'; }
+    catch(e){ $('#status').innerHTML='<span class="err">'+esc(e.message)+'</span>'; } };
+  recorder.start(); $('#rec').textContent='■ Stop'; $('#status').textContent='Recording… speak now';
+}
+function tile(k,v,d){ return `<div class="tile"><div class="k">${k}</div><div class="v">${v}</div><div class="d">${d}</div></div>`; }
+function showResult(d){
+  const tr=d.transcript||{}; const sm=d.sound; const pr=d.pair;
+  let heard='';
+  if(tr.ok){ heard=(tr.diff||[]).map(x=>x.op==='equal'?esc(x.target):(x.target?`<del>${esc(x.target)}</del> `:'')+(x.heard?`<ins>${esc(x.heard)}</ins>`:'')).join(' '); }
+  const tiles=[
+    tile('Understood', tr.ok?Math.round(tr.match*100)+'%':'—', tr.ok?'Whisper heard: “'+esc(tr.text)+'”':esc(tr.error||'')),
+    tile('Sound match', sm?sm.score+'/100':'—', sm?'vs native spread '+sm.native_spread:'no reference audio'),
+    pr? tile('Right vowel?', pr.verdict==='target'?'Yes':'Not yet', pr.confident?'MFCC + formants agree':'signals mixed')
+       : tile('Overall', d.overall??'—', 'saved to your history')
+  ].join('');
+  $('#result').innerHTML=`<div class="scores">${tiles}</div>
+    ${heard?`<p class="heard">${heard}</p>`:''}
+    <ul class="tips">${(d.tips||[]).map(t=>`<li>${esc(t)}</li>`).join('')}</ul>
+    <div class="row"><button id="pyou">▶ You</button><button id="pnat">▶ Closest native</button><button id="pboth">▶ You, then native</button></div>
+    ${d.pitch_you?`<canvas id="pc" width="900" height="150"></canvas><div class="legend">Melody (semitones vs your own average): <b style="background:var(--accent)"></b>native <b style="background:var(--bad)"></b>you</div>`:''}`;
+  const you=new Audio('/rec/'+d.recording), nat=d.best_ref_file?new Audio('/audio/'+d.best_ref_file):null;
+  $('#pyou').onclick=()=>you.play(); $('#pnat').onclick=()=>nat&&nat.play(); $('#pboth').onclick=()=>{ you.onended=()=>{ nat&&nat.play(); you.onended=null; }; you.play(); };
+  if(d.pitch_you) drawPitch(d.pitch_ref,d.pitch_you);
+}
+function drawPitch(a,b){
+  const c=$('#pc'), g=c.getContext('2d'), W=c.width, H=c.height; g.clearRect(0,0,W,H);
+  const all=[...a,...b].filter(x=>x!=null); const lo=Math.min(-6,...all), hi=Math.max(6,...all);
+  const y=v=>H-12-(v-lo)/(hi-lo)*(H-24);
+  g.strokeStyle=getComputedStyle(document.body).getPropertyValue('--line'); g.beginPath(); g.moveTo(0,y(0)); g.lineTo(W,y(0)); g.stroke();
+  [[a,'--accent'],[b,'--bad']].forEach(([arr,col])=>{ g.strokeStyle=getComputedStyle(document.documentElement).getPropertyValue(col); g.lineWidth=3; g.beginPath(); let pen=false;
+    arr.forEach((v,i)=>{ const x=i/(arr.length-1)*W; if(v==null){pen=false;return;} pen?g.lineTo(x,y(v)):g.moveTo(x,y(v)); pen=true; }); g.stroke(); });
+}
+['deck','unit'].forEach(id=>$('#'+id).onchange=()=>{ if(id==='deck') fillUnits(); renderList(); });
+$('#q').oninput=renderList;
+load();
+</script>
+</body>
+</html>

@@ -1,0 +1,314 @@
+key,french,english,type,gender,example_fr,example_en,note,unit
+core-0001,bonjour,hello / good morning,phrase,,"Bonjour, madame.","Hello, ma'am.",Use all day until evening.,U01
+core-0002,bonsoir,good evening,phrase,,"Bonsoir, tout le monde.","Good evening, everyone.",,U01
+core-0003,salut,hi / bye (informal),phrase,,"Salut, ça va ?","Hi, how's it going?",Friends only.,U01
+core-0004,au revoir,goodbye,phrase,,"Merci, au revoir !","Thanks, goodbye!",,U01
+core-0005,bonne journée,have a good day,phrase,,"Merci, bonne journée !","Thanks, have a good day!",Québec also says « bonne journée » when saying goodbye in shops.,U01
+core-0006,à bientôt,see you soon,phrase,,"À bientôt, Marie !","See you soon, Marie!",,U01
+core-0007,merci,thank you,phrase,,Merci beaucoup.,Thank you very much.,,U01
+core-0008,de rien,you're welcome,phrase,,— Merci ! — De rien.,— Thanks! — You're welcome.,Québec often says « bienvenue » for « you're welcome ».,U01
+core-0009,s'il vous plaît,please (polite),phrase,,"Un café, s'il vous plaît.","A coffee, please.",Québec: « s'il vous plaît » is also often heard as « s'il-vous-plaît » in signs.,U01
+core-0010,s'il te plaît,please (informal),phrase,,"Aide-moi, s'il te plaît.","Help me, please.",,U01
+core-0011,excusez-moi,excuse me,phrase,,"Excusez-moi, où est la gare ?","Excuse me, where is the station?",,U01
+core-0012,pardon,sorry / pardon?,phrase,,"Pardon, je ne comprends pas.","Sorry, I don't understand.",,U01
+core-0013,désolé,sorry,adj,,Je suis désolé.,I'm sorry.,Woman writes « désolée ». Same sound.,U01
+core-0014,oui,yes,adv,,"Oui, c'est ça.","Yes, that's it.",Québec informal: « ouin » (yeah).,U01
+core-0015,non,no,adv,,"Non, merci.","No, thanks.",,U01
+core-0016,ça va ?,how are you? / OK?,phrase,,Salut ! Ça va ?,Hi! How are you?,,U01
+core-0017,ça va bien,I'm doing well,phrase,,"Ça va bien, merci. Et toi ?","I'm well, thanks. And you?",,U01
+core-0018,comment allez-vous ?,how are you? (polite),phrase,,"Bonjour, comment allez-vous ?","Hello, how are you?",,U01
+core-0019,je m'appelle…,my name is…,phrase,,Je m'appelle Alex.,My name is Alex.,,U01
+core-0020,comment tu t'appelles ?,what's your name? (informal),phrase,,Salut ! Comment tu t'appelles ?,Hi! What's your name?,,U01
+core-0021,enchanté,nice to meet you,phrase,,"Enchanté, Paul.","Nice to meet you, Paul.",Woman writes « enchantée ».,U01
+core-0022,je ne comprends pas,I don't understand,phrase,,"Désolé, je ne comprends pas.","Sorry, I don't understand.",,U01
+core-0023,vous pouvez répéter ?,can you repeat?,phrase,,"Vous pouvez répéter, s'il vous plaît ?","Can you repeat, please?",,U01
+core-0024,plus lentement,more slowly,phrase,,"Plus lentement, s'il vous plaît.","More slowly, please.",,U01
+core-0025,je parle un peu français,I speak a little French,phrase,,Je parle un peu français.,I speak a little French.,,U01
+core-0026,vous parlez anglais ?,do you speak English?,phrase,,"Excusez-moi, vous parlez anglais ?","Excuse me, do you speak English?",,U01
+core-0027,comment dit-on … en français ?,how do you say … in French?,phrase,,Comment dit-on « car » en français ?,How do you say 'car' in French?,,U01
+core-0028,qu'est-ce que ça veut dire ?,what does that mean?,phrase,,"« Magasiner », qu'est-ce que ça veut dire ?","'Magasiner', what does that mean?",,U01
+core-0029,d'accord,OK / agreed,phrase,,"D'accord, à demain !","OK, see you tomorrow!",Québec informal: « correct » or « c'est beau » also mean OK.,U01
+core-0030,je,I,pron,,Je suis ici.,I am here.,"Before a vowel: j' (j'ai, j'habite).",U02
+core-0031,tu,you (informal),pron,,Tu es là ?,Are you there?,Québec: « tu » sounds like « tsu ».,U02
+core-0032,il,he / it,pron,,Il est grand.,He is tall.,,U02
+core-0033,elle,she / it,pron,,Elle est gentille.,She is kind.,,U02
+core-0034,on,we / one / people,pron,,On va au café ?,Shall we go to the café?,In speech « on » usually replaces « nous ».,U02
+core-0035,nous,we,pron,,Nous sommes prêts.,We are ready.,,U02
+core-0036,vous,you (polite or plural),pron,,Vous êtes français ?,Are you French?,,U02
+core-0037,ils / elles,they (m. / f.),pron,,Ils sont au travail.,They are at work.,,U02
+core-0038,je suis,I am,verb,,Je suis étudiant.,I am a student.,être (to be). Québec speech: « chu ».,U02
+core-0039,tu es,you are,verb,,Tu es fatigué ?,Are you tired?,,U02
+core-0040,il / elle est,he / she is,verb,,Elle est à Montréal.,She is in Montreal.,,U02
+core-0041,c'est,it is / that is,phrase,,C'est bon !,It's good!,,U02
+core-0042,ce n'est pas,it isn't,phrase,,Ce n'est pas loin.,It isn't far.,Speech: « c'est pas ».,U02
+core-0043,nous sommes,we are,verb,,Nous sommes à Toronto.,We are in Toronto.,,U02
+core-0044,vous êtes,you are (polite/plural),verb,,Vous êtes d'où ?,Where are you from?,,U02
+core-0045,ils sont,they are,verb,,Ils sont très gentils.,They are very kind.,,U02
+core-0046,je viens de…,I come from…,phrase,,Je viens de Chine.,I come from China.,venir de + country.,U02
+core-0047,j'habite à…,I live in… (city),phrase,,J'habite à Toronto.,I live in Toronto.,,U02
+core-0048,canadien,Canadian,adj,,Il est canadien.,He is Canadian.,Woman: canadienne. Nationalities take no capital letter.,U02
+core-0049,québécois,Quebecer / from Québec,adj,,Elle est québécoise.,She is a Quebecer.,,U02
+core-0050,le travail,work / job,noun,m,Je suis au travail.,I'm at work.,Québec also says « la job » (feminine!).,U02
+core-0051,je travaille,I work,verb,,Je travaille à Toronto.,I work in Toronto.,,U02
+core-0052,zéro,0,num,,,,,U03
+core-0053,un,1,num,,,,,U03
+core-0054,deux,2,num,,,,,U03
+core-0055,trois,3,num,,,,,U03
+core-0056,quatre,4,num,,,,,U03
+core-0057,cinq,5,num,,,,,U03
+core-0058,six,6,num,,,,,U03
+core-0059,sept,7,num,,,,,U03
+core-0060,huit,8,num,,,,,U03
+core-0061,neuf,9,num,,,,,U03
+core-0062,dix,10,num,,,,,U03
+core-0063,onze,11,num,,,,,U03
+core-0064,douze,12,num,,,,,U03
+core-0065,treize,13,num,,,,,U03
+core-0066,quatorze,14,num,,,,,U03
+core-0067,quinze,15,num,,,,,U03
+core-0068,seize,16,num,,,,,U03
+core-0069,dix-sept,17,num,,,,,U03
+core-0070,dix-huit,18,num,,,,,U03
+core-0071,dix-neuf,19,num,,,,,U03
+core-0072,vingt,20,num,,,,,U03
+core-0073,quel âge as-tu ?,how old are you?,phrase,,Quel âge as-tu ?,How old are you?,,U03
+core-0074,j'ai … ans,I am … years old,phrase,,J'ai vingt-huit ans.,I'm 28.,French uses avoir (to have) for age.,U03
+core-0075,un / une,a / an (m. / f.),det,,"un livre, une table","a book, a table",Learn every noun WITH its article.,U04
+core-0076,le / la / l',the (m. / f. / before vowel),det,,"le café, la rue, l'eau","the coffee, the street, the water",,U04
+core-0077,les,the (plural),det,,les amis,the friends,Liaison: « les amis » sounds like « lé-z-amis ».,U04
+core-0078,des,some (plural),det,,J'ai des questions.,I have some questions.,,U04
+core-0079,l'homme,the man,noun,m,L'homme est grand.,The man is tall.,,U04
+core-0080,la femme,the woman / wife,noun,f,La femme parle français.,The woman speaks French.,,U04
+core-0081,l'enfant,the child,noun,m/f,L'enfant joue.,The child is playing.,"Québec informal: « le jeune », « le p'tit ».",U04
+core-0082,l'ami / l'amie,the friend (m. / f.),noun,m/f,C'est mon ami.,He's my friend.,"Québec informal: « le chum » = boyfriend / buddy, « la blonde » = girlfriend.",U04
+core-0083,la maison,the house / home,noun,f,Je suis à la maison.,I'm at home.,,U04
+core-0084,l'appartement,the apartment,noun,m,L'appartement est petit.,The apartment is small.,Québec: « le logement » is very common.,U04
+core-0085,la voiture,the car,noun,f,La voiture est rouge.,The car is red.,Québec: « le char ».,U04
+core-0086,la rue,the street,noun,f,J'habite dans cette rue.,I live on this street.,Sound: rue [y] vs roue [u].,U04
+core-0087,la ville,the city,noun,f,Montréal est une grande ville.,Montreal is a big city.,,U04
+core-0088,le pays,the country,noun,m,Le Canada est un grand pays.,Canada is a big country.,,U04
+core-0089,le nom,the name,noun,m,Quel est votre nom ?,What is your name?,,U04
+core-0090,la chose,the thing,noun,f,C'est une bonne chose.,It's a good thing.,,U04
+core-0091,le livre,the book,noun,m,Je lis un livre.,I'm reading a book.,,U04
+core-0092,le téléphone,the phone,noun,m,Où est mon téléphone ?,Where is my phone?,Québec informal: « le cell ».,U04
+core-0093,l'eau,the water,noun,f,"Un verre d'eau, s'il vous plaît.","A glass of water, please.",,U04
+core-0094,la porte,the door,noun,f,Fermez la porte.,Close the door.,,U04
+core-0095,j'ai,I have,verb,,J'ai une sœur.,I have a sister.,avoir (to have).,U05
+core-0096,tu as,you have,verb,,Tu as faim ?,Are you hungry?,,U05
+core-0097,il / elle a,he / she has,verb,,Elle a deux enfants.,She has two kids.,,U05
+core-0098,nous avons,we have,verb,,Nous avons le temps.,We have time.,Speech: « on a ».,U05
+core-0099,vous avez,you have (polite/plural),verb,,Vous avez une question ?,Do you have a question?,,U05
+core-0100,ils ont,they have,verb,,Ils ont un chien.,They have a dog.,Contrast: ils sont [s] vs ils ont [z].,U05
+core-0101,il y a,there is / there are,phrase,,Il y a un problème.,There's a problem.,Speech often « y'a ».,U05
+core-0102,j'ai faim,I'm hungry,phrase,,J'ai très faim !,I'm very hungry!,,U05
+core-0103,j'ai soif,I'm thirsty,phrase,,J'ai soif. De l'eau ?,I'm thirsty. Some water?,,U05
+core-0104,la famille,the family,noun,f,Ma famille est en Chine.,My family is in China.,,U05
+core-0105,la mère,the mother,noun,f,Ma mère s'appelle Lin.,My mother's name is Lin.,,U05
+core-0106,le père,the father,noun,m,Mon père travaille beaucoup.,My father works a lot.,Québec: long vowel may sound like « paère ».,U05
+core-0107,le frère,the brother,noun,m,J'ai un frère.,I have a brother.,,U05
+core-0108,la sœur,the sister,noun,f,Ma sœur habite à Paris.,My sister lives in Paris.,,U05
+core-0109,les parents,parents / relatives,noun,m pl,Mes parents sont gentils.,My parents are kind.,,U05
+core-0110,le mari,the husband,noun,m,Son mari est québécois.,Her husband is a Quebecer.,,U05
+core-0111,le chien,the dog,noun,m,Le chien est petit.,The dog is small.,,U05
+core-0112,le chat,the cat,noun,m,J'ai un chat noir.,I have a black cat.,,U05
+core-0113,ne … pas,not,adv,,Je ne sais pas.,I don't know.,"Speech drops « ne »: « je sais pas » (Québec: « j'sais pas », « chais pas »).",U06
+core-0114,ne … jamais,never,adv,,Je ne bois jamais de café.,I never drink coffee.,,U06
+core-0115,ne … plus,no longer / not anymore,adv,,Il n'habite plus ici.,He doesn't live here anymore.,,U06
+core-0116,ne … rien,nothing,pron,,Je ne vois rien.,I don't see anything.,,U06
+core-0117,personne,nobody / person,pron,,Il n'y a personne.,There's nobody.,,U06
+core-0118,je ne sais pas,I don't know,phrase,,Je ne sais pas où il est.,I don't know where he is.,,U06
+core-0119,pas de problème,no problem,phrase,,— Merci ! — Pas de problème.,— Thanks! — No problem.,Québec: « pas de trouble » (informal).,U06
+core-0120,qui,who,q,,Qui est-ce ?,Who is it?,,U07
+core-0121,quoi,what,q,,Tu fais quoi ?,What are you doing?,,U07
+core-0122,qu'est-ce que,what (question start),q,,Qu'est-ce que tu veux ?,What do you want?,,U07
+core-0123,où,where,q,,Où sont les toilettes ?,Where is the restroom?,,U07
+core-0124,quand,when,q,,Quand est-ce que tu arrives ?,When do you arrive?,,U07
+core-0125,comment,how,q,,Comment ça marche ?,How does it work?,,U07
+core-0126,pourquoi,why,q,,Pourquoi tu apprends le français ?,Why are you learning French?,,U07
+core-0127,parce que,because,conj,,Parce que je veux habiter au Québec.,Because I want to live in Québec.,,U07
+core-0128,combien,how much / how many,q,,C'est combien ?,How much is it?,Québec: « ça coûte combien ? ».,U07
+core-0129,quel / quelle,which / what,q,,Quelle heure est-il ?,What time is it?,,U07
+core-0130,est-ce que…,question marker (yes/no),q,,Est-ce que tu parles anglais ?,Do you speak English?,Speech: just raise your voice: « Tu parles anglais ? ». Québec adds « -tu »: « Tu parles-tu anglais ? ».,U07
+core-0131,parler,to speak,verb,,Je parle français et anglais.,I speak French and English.,,U08
+core-0132,aimer,to like / to love,verb,,J'aime le café.,I like coffee.,,U08
+core-0133,habiter,to live (somewhere),verb,,Où habites-tu ?,Where do you live?,Québec: « rester » also means to live somewhere: « Je reste à Laval ».,U08
+core-0134,travailler,to work,verb,,Elle travaille dans un bureau.,She works in an office.,,U08
+core-0135,manger,to eat,verb,,On mange à midi.,We eat at noon.,,U08
+core-0136,regarder,to watch / look at,verb,,Je regarde un film.,I'm watching a movie.,,U08
+core-0137,écouter,to listen to,verb,,J'écoute de la musique.,I'm listening to music.,,U08
+core-0138,chercher,to look for,verb,,Je cherche mes clés.,I'm looking for my keys.,,U08
+core-0139,trouver,to find,verb,,Je ne trouve pas mon sac.,I can't find my bag.,,U08
+core-0140,donner,to give,verb,,Donne-moi ça.,Give me that.,,U08
+core-0141,penser,to think,verb,,Je pense que oui.,I think so.,,U08
+core-0142,demander,to ask,verb,,Je demande l'heure.,I'm asking the time.,,U08
+core-0143,arriver,to arrive / to happen,verb,,J'arrive !,I'm coming!,« Qu'est-ce qui arrive ? » = What's happening?,U08
+core-0144,rester,to stay,verb,,Je reste à la maison.,I'm staying home.,,U08
+core-0145,acheter,to buy,verb,,J'achète du pain.,I'm buying bread.,Québec: « magasiner » = to go shopping.,U08
+core-0146,étudier,to study,verb,,J'étudie le français.,I'm studying French.,,U08
+core-0147,commencer,to start,verb,,Le cours commence à neuf heures.,Class starts at nine.,,U08
+core-0148,payer,to pay,verb,,Je peux payer par carte ?,Can I pay by card?,,U08
+core-0149,je vais,I go / I'm going,verb,,Je vais au travail.,I'm going to work.,aller (to go). Québec speech: « m'as » = je vais (very informal).,U09
+core-0150,tu vas,you go,verb,,Tu vas où ?,Where are you going?,,U09
+core-0151,il / elle va,he / she goes,verb,,Elle va à l'école.,She goes to school.,,U09
+core-0152,on y va,let's go,phrase,,"Allez, on y va !","Come on, let's go!",,U09
+core-0153,à,to / at / in (city),prep,,Je suis à Montréal.,I'm in Montreal.,"à + le = au, à + les = aux.",U09
+core-0154,au / à la,to the / at the,prep,,"Je vais au café, puis à la banque.","I'm going to the café, then to the bank.",,U09
+core-0155,de,of / from,prep,,Le livre de Paul.,Paul's book.,"de + le = du, de + les = des.",U09
+core-0156,dans,in / inside,prep,,C'est dans le sac.,It's in the bag.,,U09
+core-0157,chez,at (someone's place),prep,,Je suis chez moi.,I'm at home.,,U09
+core-0158,avec,with,prep,,Je viens avec toi.,I'm coming with you.,,U09
+core-0159,pour,for / in order to,prep,,C'est pour toi.,It's for you.,,U09
+core-0160,sur,on,prep,,Le café est sur la table.,The coffee is on the table.,,U09
+core-0161,sous,under,prep,,Le chat est sous la table.,The cat is under the table.,,U09
+core-0162,l'école,the school,noun,f,Les enfants sont à l'école.,The kids are at school.,,U09
+core-0163,le magasin,the store,noun,m,Le magasin ferme à 18 h.,The store closes at 6 p.m.,Québec: « le dépanneur » = convenience store.,U09
+core-0164,la gare,the train station,noun,f,La gare est près d'ici.,The station is near here.,,U09
+core-0165,le métro,the subway,noun,m,Je prends le métro.,I take the subway.,,U09
+core-0166,la banque,the bank,noun,f,La banque est fermée.,The bank is closed.,,U09
+core-0167,le bureau,the office / desk,noun,m,Je suis au bureau.,I'm at the office.,,U09
+core-0168,ici,here,adv,,Viens ici !,Come here!,Québec informal: « icitte ».,U09
+core-0169,là,there / here,adv,,Je suis là.,I'm here.,Québec speech uses « là » as a filler at the end of sentences.,U09
+core-0170,près de,near,prep,,J'habite près du parc.,I live near the park.,,U09
+core-0171,loin de,far from,prep,,C'est loin d'ici ?,Is it far from here?,,U09
+core-0172,à gauche / à droite,to the left / right,phrase,,Tournez à droite.,Turn right.,,U09
+core-0173,tout droit,straight ahead,phrase,,Continuez tout droit.,Keep going straight.,,U09
+core-0174,trente,30,num,,,,,U10
+core-0175,quarante,40,num,,,,,U10
+core-0176,cinquante,50,num,,,,,U10
+core-0177,soixante,60,num,,,,,U10
+core-0178,soixante-dix,70,num,,,,,U10
+core-0179,quatre-vingts,80,num,,,,,U10
+core-0180,quatre-vingt-dix,90,num,,,,,U10
+core-0181,cent,100,num,,,,,U10
+core-0182,mille,1000,num,,,,,U10
+core-0183,lundi,Monday,noun,m,"Lundi, je travaille.","On Monday, I work.",,U10
+core-0184,mardi,Tuesday,noun,m,,,,U10
+core-0185,mercredi,Wednesday,noun,m,,,,U10
+core-0186,jeudi,Thursday,noun,m,,,,U10
+core-0187,vendredi,Friday,noun,m,,,,U10
+core-0188,samedi,Saturday,noun,m,,,,U10
+core-0189,dimanche,Sunday,noun,m,,,,U10
+core-0190,le week-end,the weekend,noun,m,Bon week-end !,Have a good weekend!,Québec: « la fin de semaine ».,U10
+core-0191,aujourd'hui,today,adv,,"Aujourd'hui, il fait froid.",Today it's cold.,,U10
+core-0192,demain,tomorrow,adv,,À demain !,See you tomorrow!,,U10
+core-0193,hier,yesterday,adv,,"Hier, j'ai travaillé.",Yesterday I worked.,,U10
+core-0194,maintenant,now,adv,,Je pars maintenant.,I'm leaving now.,"Québec informal: « là, là » = right now.",U10
+core-0195,le jour,the day,noun,m,Il y a sept jours dans une semaine.,There are seven days in a week.,,U10
+core-0196,la semaine,the week,noun,f,La semaine prochaine.,Next week.,,U10
+core-0197,le mois,the month,noun,m,Le mois de janvier.,The month of January.,,U10
+core-0198,l'année / l'an,the year,noun,f / m,Bonne année !,Happy New Year!,,U10
+core-0199,l'heure,the hour / time (clock),noun,f,Il est quelle heure ?,What time is it?,,U10
+core-0200,le matin,the morning,noun,m,Je cours le matin.,I run in the morning.,,U10
+core-0201,l'après-midi,the afternoon,noun,m,"Cet après-midi, je suis libre.",This afternoon I'm free.,,U10
+core-0202,le soir,the evening,noun,m,"Ce soir, on mange chez moi.",Tonight we eat at my place.,,U10
+core-0203,la nuit,the night,noun,f,Bonne nuit !,Good night!,,U10
+core-0204,le temps,time / weather,noun,m,Je n'ai pas le temps.,I don't have time.,,U10
+core-0205,toujours,always / still,adv,,Il est toujours en retard.,He's always late.,,U10
+core-0206,souvent,often,adv,,Je vais souvent au parc.,I often go to the park.,,U10
+core-0207,parfois,sometimes,adv,,"Parfois, je cuisine.",Sometimes I cook.,,U10
+core-0208,déjà,already,adv,,Tu as déjà mangé ?,Have you already eaten?,,U10
+core-0209,encore,again / still / more,adv,,Encore une fois !,One more time!,,U10
+core-0210,en retard,late,phrase,,"Désolé, je suis en retard.","Sorry, I'm late.",,U10
+core-0211,je veux,I want,verb,,Je veux un café.,I want a coffee.,vouloir. Polite: « je voudrais ».,U11
+core-0212,je voudrais,I would like,verb,,"Je voudrais l'addition, s'il vous plaît.","I'd like the bill, please.",Québec: « la facture » for the bill.,U11
+core-0213,le café,the coffee / café,noun,m,"Un café au lait, s'il vous plaît.","A coffee with milk, please.",,U11
+core-0214,le thé,the tea,noun,m,Je bois du thé vert.,I drink green tea.,,U11
+core-0215,le pain,the bread,noun,m,"Du pain, s'il vous plaît.","Some bread, please.",,U11
+core-0216,la viande,the meat,noun,f,Je ne mange pas de viande.,I don't eat meat.,,U11
+core-0217,le poulet,the chicken,noun,m,Le poulet est délicieux.,The chicken is delicious.,,U11
+core-0218,le poisson,the fish,noun,m,J'aime le poisson.,I like fish.,Sound: poisson [s] vs poison [z].,U11
+core-0219,les légumes,vegetables,noun,m pl,Mange tes légumes !,Eat your vegetables!,,U11
+core-0220,le fromage,the cheese,noun,m,Le fromage du Québec est bon.,Québec cheese is good.,,U11
+core-0221,du / de la / de l',"some (food, uncountable)",det,,Je prends du riz et de la soupe.,I'll have some rice and some soup.,After a negative: « pas de riz ».,U11
+core-0222,boire,to drink,verb,,Tu veux boire quelque chose ?,Do you want to drink something?,,U11
+core-0223,prendre,to take / to have (food),verb,,Je prends le métro. Je prends une soupe.,I take the subway. I'll have a soup.,,U11
+core-0224,le déjeuner,lunch (France) / breakfast (Québec),noun,m,On déjeune à midi.,We have lunch at noon.,"Québec: déjeuner = breakfast, dîner = lunch, souper = dinner.",U11
+core-0225,le dîner,dinner (France) / lunch (Québec),noun,m,Le dîner est prêt.,Dinner (Québec: lunch) is ready.,,U11
+core-0226,l'addition,the bill (restaurant),noun,f,"L'addition, s'il vous plaît.","The bill, please.",Québec: « la facture ».,U11
+core-0227,c'est combien ?,how much is it?,phrase,,"Ce pain, c'est combien ?",How much is this bread?,,U11
+core-0228,l'argent,money / silver,noun,m,Je n'ai pas d'argent.,I don't have money.,"Québec informal: « le cash », « le bidou ».",U11
+core-0229,le dollar,the dollar,noun,m,Ça coûte dix dollars.,It costs ten dollars.,Québec informal: « une piasse » = a dollar.,U11
+core-0230,bon / bonne,good,adj,,C'est un bon restaurant.,It's a good restaurant.,Goes BEFORE the noun.,U12
+core-0231,petit / petite,small,adj,,un petit appartement,a small apartment,Before the noun.,U12
+core-0232,grand / grande,big / tall,adj,,une grande maison,a big house,Before the noun.,U12
+core-0233,nouveau / nouvelle,new,adj,,un nouveau travail,a new job,Before the noun.,U12
+core-0234,vieux / vieille,old,adj,,un vieux livre,an old book,Before the noun.,U12
+core-0235,beau / belle,beautiful / handsome,adj,,Il fait beau.,The weather is nice.,Québec informal: « beau » is also « OK »: « c'est beau ».,U12
+core-0236,jeune,young,adj,,Elle est jeune.,She's young.,,U12
+core-0237,content / contente,happy / pleased,adj,,Je suis content de te voir.,I'm happy to see you.,,U12
+core-0238,fatigué / fatiguée,tired,adj,,Je suis très fatigué.,I'm very tired.,Québec informal: « brûlé » = exhausted.,U12
+core-0239,facile,easy,adj,,C'est facile !,It's easy!,,U12
+core-0240,difficile,difficult,adj,,Le français est difficile ?,Is French difficult?,,U12
+core-0241,cher / chère,expensive / dear,adj,,C'est trop cher.,It's too expensive.,,U12
+core-0242,chaud / chaude,hot / warm,adj,,Le café est chaud.,The coffee is hot.,,U12
+core-0243,froid / froide,cold,adj,,Il fait froid à Montréal.,It's cold in Montreal.,,U12
+core-0244,important / importante,important,adj,,C'est très important.,It's very important.,,U12
+core-0245,prêt / prête,ready,adj,,Tu es prêt ?,Are you ready?,,U12
+core-0246,libre,free (available),adj,,Tu es libre ce soir ?,Are you free tonight?,,U12
+core-0247,autre,other,adj,,Une autre fois.,Another time.,,U12
+core-0248,même,same / even,adj,,C'est la même chose.,It's the same thing.,,U12
+core-0249,très,very,adv,,C'est très bon.,It's very good.,"Québec informal: « vraiment », « full » (very informal).",U12
+core-0250,trop,too / too much,adv,,C'est trop loin.,It's too far.,,U12
+core-0251,beaucoup,a lot / much,adv,,Merci beaucoup !,Thanks a lot!,,U12
+core-0252,un peu,a little,adv,,Je parle un peu français.,I speak a little French.,,U12
+core-0253,assez,enough / quite,adv,,J'ai assez mangé.,I've eaten enough.,,U12
+core-0254,faire,to do / to make,verb,,Qu'est-ce que tu fais ?,What are you doing?,,U13
+core-0255,il fait beau,the weather is nice,phrase,,"Aujourd'hui, il fait beau.",Today the weather is nice.,,U13
+core-0256,il fait froid,it's cold,phrase,,"En hiver, il fait très froid.",In winter it's very cold.,Québec: « il fait frette » (informal).,U13
+core-0257,il pleut,it's raining,phrase,,"Il pleut, prends un parapluie.","It's raining, take an umbrella.",,U13
+core-0258,il neige,it's snowing,phrase,,Il neige beaucoup au Québec.,It snows a lot in Québec.,,U13
+core-0259,l'hiver,winter,noun,m,L'hiver est long.,Winter is long.,,U13
+core-0260,l'été,summer,noun,m,"En été, on va au lac.",In summer we go to the lake.,,U13
+core-0261,faire du sport,to do sports,phrase,,Je fais du sport le week-end.,I do sports on weekends.,,U13
+core-0262,faire les courses,to do the groceries,phrase,,Je fais les courses le samedi.,I do groceries on Saturday.,Québec: « faire l'épicerie ».,U13
+core-0263,jouer,to play,verb,,Les enfants jouent dehors.,The kids are playing outside.,,U13
+core-0264,lire,to read,verb,,J'aime lire le soir.,I like reading in the evening.,,U13
+core-0265,écrire,to write,verb,,J'écris un courriel.,I'm writing an email.,Québec says « courriel »; France often « e-mail ».,U13
+core-0266,dormir,to sleep,verb,,Je dors mal.,I sleep badly.,,U13
+core-0267,sortir,to go out,verb,,On sort ce soir ?,Are we going out tonight?,,U13
+core-0268,partir,to leave,verb,,Le train part à huit heures.,The train leaves at eight.,,U13
+core-0269,venir,to come,verb,,Tu viens avec nous ?,Are you coming with us?,,U13
+core-0270,voir,to see,verb,,On se voit demain ?,See each other tomorrow?,,U13
+core-0271,savoir,to know (a fact),verb,,Je sais nager.,I know how to swim.,,U13
+core-0272,connaître,"to know (a person, place)",verb,,Tu connais Montréal ?,Do you know Montreal?,,U13
+core-0273,dire,to say,verb,,Qu'est-ce que tu dis ?,What are you saying?,Québec: « dire » ≈ « dzire ».,U13
+core-0274,comprendre,to understand,verb,,Tu comprends ?,Do you understand?,,U13
+core-0275,apprendre,to learn,verb,,J'apprends le français.,I'm learning French.,,U13
+core-0276,je peux,I can,verb,,Je peux vous aider ?,Can I help you?,pouvoir.,U16
+core-0277,tu peux,you can,verb,,Tu peux répéter ?,Can you repeat?,,U16
+core-0278,je dois,I must / I have to,verb,,Je dois partir.,I have to leave.,devoir.,U16
+core-0279,il faut,it's necessary / one must,phrase,,Il faut parler français au Québec.,You need to speak French in Québec.,,U16
+core-0280,je vais + infinitif,I'm going to (do),phrase,,Je vais apprendre le français.,I'm going to learn French.,Near future: aller + infinitive.,U16
+core-0281,j'aimerais,I would like (to),verb,,J'aimerais habiter à Québec.,I would like to live in Québec City.,,U16
+core-0282,avoir besoin de,to need,phrase,,J'ai besoin d'aide.,I need help.,,U16
+core-0283,aider,to help,verb,,Tu peux m'aider ?,Can you help me?,,U16
+core-0284,mon / ma / mes,my,det,,"mon père, ma mère, mes amis","my father, my mother, my friends",Before a vowel use « mon » even for feminine: mon amie.,U15
+core-0285,ton / ta / tes,your (informal),det,,C'est ton sac ?,Is that your bag?,,U15
+core-0286,son / sa / ses,his / her,det,,Elle aime son travail.,She likes her job.,"Agrees with the thing owned, not the owner.",U15
+core-0287,notre / nos,our,det,,Notre maison est petite.,Our house is small.,,U15
+core-0288,votre / vos,your (polite/plural),det,,"Votre nom, s'il vous plaît ?","Your name, please?",,U15
+core-0289,leur / leurs,their,det,,C'est leur voiture.,It's their car.,,U15
+core-0290,moi,me,pron,,"Moi, j'aime le thé.","Me, I like tea.",,U15
+core-0291,toi,you (stressed),pron,,Et toi ?,And you?,,U15
+core-0292,et,and,conj,,du pain et du fromage,bread and cheese,,U15
+core-0293,mais,but,conj,,"C'est bon, mais c'est cher.","It's good, but it's expensive.",,U15
+core-0294,ou,or,conj,,Thé ou café ?,Tea or coffee?,« où » with accent = where.,U15
+core-0295,aussi,also / too,adv,,Moi aussi !,Me too!,,U15
+core-0296,alors,so / then,conj,,"Alors, on y va ?","So, shall we go?",Québec speech: « fait que » / « faque » = so.,U15
+core-0297,puis,then,adv,,"Je mange, puis je pars.","I eat, then I leave.",Québec speech: « pis » (also = and).,U15
+core-0298,si,if / yes (to a negative),conj,,— Tu ne viens pas ? — Si !,— You're not coming? — Yes I am!,,U15
+core-0299,tout / toute / tous,all / every,det,,Tout le monde est là.,Everyone is here.,,U15
+core-0300,quelque chose,something,pron,,Tu veux quelque chose ?,Do you want something?,,U15
+core-0301,rien,nothing,pron,,Rien de spécial.,Nothing special.,,U15
+core-0302,quelqu'un,someone,pron,,Il y a quelqu'un ?,Is anyone there?,,U15
+core-0303,peut-être,maybe,adv,,Peut-être demain.,Maybe tomorrow.,,U15
+core-0304,bien,well / good,adv,,Tu parles bien !,You speak well!,Québec speech: « ben » = well / really.,U15
+core-0305,mal,badly,adv,,J'ai mal dormi.,I slept badly.,,U15
+core-0306,j'ai mal à…,my … hurts,phrase,,J'ai mal à la tête.,I have a headache.,,U15
+core-0307,j'ai fait,I did / made,verb,,J'ai fait mes devoirs.,I did my homework.,Passé composé: avoir + past participle.,U18
+core-0308,j'ai mangé,I ate,verb,,J'ai mangé une pizza.,I ate a pizza.,,U18
+core-0309,j'ai vu,I saw,verb,,J'ai vu un bon film.,I saw a good movie.,,U18
+core-0310,j'ai pris,I took / had,verb,,J'ai pris le bus.,I took the bus.,,U18
+core-0311,je suis allé,I went,verb,,Je suis allé à Québec.,I went to Québec City.,Movement verbs use être. Woman writes « allée ».,U18
+core-0312,je suis arrivé,I arrived,verb,,Je suis arrivé hier.,I arrived yesterday.,,U18
+core-0313,c'était,it was,verb,,C'était super !,It was great!,Québec informal: « c'était l'fun ».,U18
