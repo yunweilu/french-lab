@@ -18,10 +18,13 @@ how it teaches you. Nothing to install for this part.
 | 10–13 | Ears: Sound Pairs in Anki, the Pronunciation Lab, or 2 Memrise videos |
 | 13–30 | `/learnfrench` class in the chat |
 
-## One-time setup (one step, macOS)
+## Get it (macOS)
 
-Double-click **`Setup French Lab.command`** in this folder (first time: right-click › Open › Open if macOS
-blocks it), or in Terminal:
+1. Open https://github.com/yunweilu/french-lab, click the green **Code** button, then **Download ZIP**.
+   (If you have git: `git clone https://github.com/yunweilu/french-lab.git` instead.)
+2. Unzip it and move the folder wherever you like, e.g. `~/Documents/french-lab`.
+3. Double-click **`Setup French Lab.command`** inside the folder (first time: right-click › Open › Open if macOS
+   blocks it). Or in Terminal:
 
 ```bash
 cd path/to/this/folder
@@ -29,15 +32,18 @@ cd path/to/this/folder
 ```
 
 It installs the Python tools, Anki (via Homebrew if available), the `/learnfrench` skill for Claude Code,
-builds `output/FrenchLab.apkg` with audio and opens it in Anki: click **Import** there. It's safe to run again,
-and it's the fix for "something doesn't work after copying the folder".
+creates your blank profile files, builds `output/FrenchLab.apkg` with audio and opens it in Anki: click
+**Import** there. It's safe to run again, and it's the fix for "something doesn't work after moving the folder".
+
+You also need [Claude Code](https://claude.com/claude-code) installed and signed in. Then open the folder with it
+and type `/learnfrench` for your first class.
 
 ## Sharing with someone else
 
-Run `./share.sh`. It makes `dist/FrenchLab.zip` without your profile, classes, recordings or Python environment
-(blank profile files come from `templates/`). They unzip it anywhere, double-click `Setup French Lab.command`,
-open Claude Code in the folder and type `/learnfrench`. Don't send this folder itself: it contains your data,
-and its `.venv` only works on your Mac.
+Send them the link to this repository. Your profile, classes, recordings and added words are not in the
+repository (see `.gitignore`), so they start fresh. Alternatively `./share.sh` makes `dist/FrenchLab.zip` with
+the same contents for people without GitHub. Don't send your folder itself: it contains your data, and its
+`.venv` only works on your Mac.
 
 ## After setup
 
